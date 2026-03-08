@@ -1,0 +1,9 @@
+
+pyTelegramBotAPI
+requests
+schedule
+flask
+pycryptodome
+protobuf-decoder
+pyjwt
+protobuf
